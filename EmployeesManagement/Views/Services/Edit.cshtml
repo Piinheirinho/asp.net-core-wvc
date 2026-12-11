@@ -1,0 +1,30 @@
+@model EmployeesManagement.Models.Service
+@{
+ViewData["Title"] = "Editar Serviço";
+}
+<h1>Editar Serviço</h1>
+<form asp-action="Edit" method="post">
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>>
+
+<input type="hidden" asp-for="Id" />
+
+<div class="mb-3">
+<label asp-for="Servico" class="form-label"></label>
+<input asp-for="Servico" class="form-control" />
+<span asp-validation-for="Servico" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+<label asp-for="ValorHora" class="form-label"></label>
+<input asp-for="ValorHora" class="form-control"/>
+<span asp-validation-for="ValorHora" class="text-danger"></span>
+</div>
+
+<div class="mb-3" form-check>
+<input asp-for="Activo" class="form-check-input" />
+<label asp-for="Activo" class="form-check-label"></label>
+</div>
+
+<button type="submit" class="btn btn-primary">Guardar</button>
+<a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
